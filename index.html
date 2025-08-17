@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    
+    <div class="container">
+
+        <h1><img src="assets/images/logo1.png" alt=""></h1>
+        <form id="PasswordGen">
+            <input type="text" name="inp_password" id="inp_password" size="35" spellcheck="false">
+            <div class="forms-input">
+                <input type="range" name="passwd_length" id="passwd_length" min="10" max="100" value="">
+                <span class="ntam"></span>
+                <input type="checkbox" name="incNumbers" id="incNumbers"> <span>Digitos [0-9]</span>
+                <input type="checkbox" name="incSymbols" id="incSymbols"> <span>Simbolos [!@#]</span>
+            </div>
+            <button type="submit" id="GenPass">Gerar senha</button>
+        </form>
+
+    </div>
+
+    <span id="autor-desenvolvedor">Desenvolvido por <a href="https://github.com/higorfernandoeliseo">Igor Eliseo</a>.</span>
+    <script src="assets/js/index.js" defer></script>
+</body>
+</html>

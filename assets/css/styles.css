@@ -1,0 +1,142 @@
+* {
+    margin: unset;
+    padding: unset;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'inter';
+    src: url('fonts/Inter-Regular.otf');
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: 'inter';
+    src: url('fonts/Inter-Medium.otf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'inter';
+    src: url('fonts/Inter-Bold.otf');
+    font-weight: 700;
+}
+
+body {
+    font-family: 'inter', Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background-color: #f5fefd;
+    flex-direction: column;
+}
+
+div.container {
+    height: 268px;
+    flex-direction: column;
+    background-color: #fff;
+    padding: 25px;
+    overflow: hidden;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0px 3px 3px #556e6e27;
+}
+
+div.container h1 {
+    text-align: center;
+    color: #000;
+    margin-bottom: 25px;
+}
+
+.forms-input {
+    margin-top: 10px;
+}
+
+#PasswordGen input[type="text"] {
+    display: flex;
+    width: 100%;
+}
+
+#PasswordGen input[type="text"]#inp_password {
+    border: 2px solid #d9dee2;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 8px;
+}
+
+#PasswordGen input[type="text"]#inp_password:focus {
+    border: 2px solid #29ccb1;
+    outline: none;
+}
+
+input[type="range"]#passwd_length {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 0.2em;
+    position: relative;
+    top: -5px;
+    border-radius: 5px;
+    background-color: #0979df;
+    border-radius: 7px;
+    outline: none;
+}
+
+input[type="range"]#passwd_length::-webkit-slider-thumb,
+input[type="range"]#passwd_length::-moz-range-thumb {
+    color: #29ccb1;
+}
+
+
+#PasswordGen span {
+    color: #1e1e1c;
+    margin-right: 40px;
+    font-weight: 100;
+    margin-left: 6px;
+}
+
+#PasswordGen span.ntam {
+    color: #2a3541b2;
+    width: 40px;
+    display: inline-block;
+}
+
+
+#PasswordGen #GenPass {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    margin-top: 25px;
+    color: #fff;
+    font-weight: 700;
+    border: 1px solid #04a78a;
+    border-radius: 8px;
+    background-color: #04a78a;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all .4s ease;
+}
+
+#PasswordGen #GenPass:hover,
+#PasswordGen #GenPass:focus {
+    background-color: #1e1e1c;
+    border: 1px solid #1e1e1c;
+}
+
+#autor-desenvolvedor {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+#autor-desenvolvedor a {
+    text-decoration: none;
+    color: #1e1e1c;
+}
+#autor-desenvolvedor a:hover {
+    color: #2a3541b2;
+    text-decoration: underline;
+}
